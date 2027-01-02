@@ -24,13 +24,14 @@
 
 内置 Mozilla [PDF.js](https://github.com/mozilla/pdf.js) 5.6.205 及所需资源。其原始许可证与第三方声明见 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)，也已嵌入 HTML。仅需下载 HTML 即可运行。
 
+## 关于东哥
+
+东哥，香港保险顾问，AI爱好者，公众号：东哥在湾区主理人。
+
+欢迎添加东哥微信：jetorz 沟通。
+
+希望加入社群的话，微信联系东哥。
+
 ## 许可证 | License
 
 LongPrint 的原创代码与项目文档采用 [MIT License](LICENSE)。允许使用、修改、再发布及商用，但需保留版权及许可证声明。内嵌 PDF.js 及其他第三方资源仍分别适用其原始许可，详见 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)；再发布时须保留相应声明。
-
-LongPrint's original code and project documentation are licensed under the MIT License. Bundled third-party resources retain their respective licenses; see [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
-
-## English overview
-
-LongPrint is a self-contained, offline browser utility for printing long screenshots and PDF pages onto A4 paper. It detects text rows and prefers cuts in the gaps, while allowing pictures to span page boundaries. Download the HTML, open it locally, import files, and print or save as PDF.
-
